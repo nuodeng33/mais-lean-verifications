@@ -1,0 +1,707 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+MAISPolynomialBranches.lean: OK
+MAISParametricPolynomials.lean: OK
+MAISRealSignature.lean: OK
+MAISSymmetricElimination.lean: OK
+MAISParametricSignature.lean: OK
+MAISPolynomialSigns.lean: OK
+MAISHermiteQuery.lean: OK
+MAISParametricElimination.lean: OK
+MAISRealQuantifierElimination.lean: OK
+O34ParameterComplements.lean: OK
+O34SaturatedRegret.lean: OK
+O34SaturationGeometry.lean: OK
+O34SaturationEndpoint.lean: OK
+O34MultiplierRemoval.lean: OK
+O34EpigraphWeak.lean: OK
+O34StationaryReverse.lean: OK
+O34FiniteQuadraticDescent.lean: OK
+O34ExactCrossingDual.lean: OK
+O34MidpointProgram.lean: OK
+O34ProgramAttainment.lean: OK
+O34PolicyScalar.lean: OK
+O34PolicyGauge.lean: OK
+O34PairGaugeAttainment.lean: OK
+O34FirstOrderOverlap.lean: OK
+O34ZeroMixture.lean: OK
+O34FirstOrderBounds.lean: OK
+O34FirstOrderLower.lean: OK
+O34FirstOrderSequence.lean: OK
+O34ZeroSliceFinite.lean: OK
+O34SixLocalLP.lean: OK
+O34ForwardTaylor.lean: OK
+O34TangentRealization.lean: OK
+O34ChartFirstOrder.lean: OK
+O34RegularCoercivity.lean: OK
+O34RadiusSlopeUsage.lean: OK
+O34GaugeContrast.lean: OK
+O34RegularFiber.lean: OK
+O34RegularLocalization.lean: OK
+O34RegularRadiusLimit.lean: OK
+O34BoundaryCompanion.lean: OK
+O34BoundaryFiber.lean: OK
+O34BoundaryCoercivity.lean: OK
+O34BoundaryRadiusLimit.lean: OK
+O34ReverseMirror.lean: OK
+O34SingularAmbiguity.lean: OK
+O34SingularPositive.lean: OK
+O34SingularPositiveLimit.lean: OK
+O34RadiusTrichotomy.lean: OK
+O34PairSegmentActual.lean: OK
+O34SegmentDegenerate.lean: OK
+O34PairSegmentGeneral.lean: OK
+O34SegmentCandidates.lean: OK
+O34SegmentAlgebraic.lean: OK
+O34DegreeFour.lean: OK
+O34OrderedSegmentMaximum.lean: OK
+O34ThresholdQE.lean: OK
+O34ThresholdAlgebraic.lean: OK
+O34ThresholdExactOutput.lean: OK
+O34ThresholdAlgebraicInputs.lean: OK
+O34GraphZeroLocus.lean: OK
+O34GraphBoundConstants.lean: OK
+O34GraphTwoSided.lean: OK
+O34ZeroSliceVertices.lean: OK
+O34SixLPAttained.lean: OK
+O34SixLPRadius.lean: OK
+O34CompanionEndpoints.lean: OK
+O34OriginalPropositions.lean: OK
+O34ProfilePushforward.lean: OK
+O34LinearRadiusBounds.lean: OK
+O34RelativeAlgebraicity.lean: OK
+O34RationalQueryWitness.lean: OK
+O34FullClassPolicy.lean: OK
+O34FullClassPolicyDot.lean: OK
+=== MAISPolynomialBranches.lean
+'MAIS.PolynomialBranches.Expr.run_signTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISParametricPolynomials.lean
+'MAIS.ParametricPolynomials.leading_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.ParametricPolynomials.divMod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.ParametricPolynomials.gcd_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.ParametricPolynomials.makeMonic_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISRealSignature.lean
+'MAIS.RealSignature.diagonalSignature_eq_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealSignature.HasSignature.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealSignature.hasSignature_weightedTrace_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealSignature.hasSignature_weightedTrace_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealSignature.hasSignature_weightedTrace_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISSymmetricElimination.lean
+'MAIS.SymmetricElimination.hasSignature_matrixSignature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.SymmetricElimination.matrixSignature_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISParametricSignature.lean
+'MAIS.ParametricSignature.run_compileSignature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.ParametricSignature.hasSignature_compileSignature' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISPolynomialSigns.lean
+'MAIS.PolynomialSigns.eventually_endSigns_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.PolynomialSigns.eventually_endSigns_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.PolynomialSigns.exists_satisfying_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.PolynomialSigns.count_signs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.PolynomialSigns.tarskiQuery_prod_powers_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.PolynomialSigns.exists_satisfying_iff_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISHermiteQuery.lean
+'MAIS.HermiteQuery.hasSignature_hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.hermite_entry_eq_sum_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.hasSignature_of_hermite_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.testPolynomial_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.testPolynomial_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.testPolynomial_eq_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.exists_satisfying_iff_hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.exists_satisfying_iff_hermite_congruences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.hasSignature_hermiteQueryValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.exists_satisfying_iff_hermiteQueryValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.HermiteQuery.rationalFeasible_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISParametricElimination.lean
+'MAIS.ParametricElimination.compileExists_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MAISRealQuantifierElimination.lean
+'MAIS.RealQuantifierElimination.project_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealQuantifierElimination.Formula.eliminate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.RealQuantifierElimination.mem_finiteValues_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ParameterComplements.lean
+O34ParameterComplements.lean:28:43: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34ParameterComplements.lean:28:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O34.pair_range_eq_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.pair_range_eq_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SaturatedRegret.lean
+'O34.regretD_compX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.regretD_compY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_regret_image_saturated_eq_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SaturationGeometry.lean
+O34SaturationGeometry.lean:48:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationGeometry.lean:52:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationGeometry.lean:65:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationGeometry.lean:69:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationGeometry.lean:81:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+O34SaturationGeometry.lean:97:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.contraction_profile_hull_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SaturationEndpoint.lean
+O34SaturationEndpoint.lean:35:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationEndpoint.lean:35:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationEndpoint.lean:36:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34SaturationEndpoint.lean:36:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.exact_saturation_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_feasible_to_positive_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34MultiplierRemoval.lean
+O34MultiplierRemoval.lean:23:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:23:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:24:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:24:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:25:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:25:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:26:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34MultiplierRemoval.lean:26:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.thm105_remove_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34EpigraphWeak.lean
+'O34.regretD_le_of_cross_epigraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34StationaryReverse.lean
+'O34.stationary_overlap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.active_profile_stationary_realizes_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FiniteQuadraticDescent.lean
+'O34.finite_strict_quad_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.crossing_exists_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.no_strict_step_at_cross_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ExactCrossingDual.lean
+'O34.regret_epigraph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34MidpointProgram.lean
+'O34.midpoint_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.positive_pair_midpoint_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.threshold_le_iff_seven_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ProgramAttainment.lean
+O34ProgramAttainment.lean:65:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34ProgramAttainment.lean:65:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34ProgramAttainment.lean:66:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34ProgramAttainment.lean:66:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.exact_program_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_program_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_program_attained_graph_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34PolicyScalar.lean
+'O34.common_action_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.common_action_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34PolicyGauge.lean
+'O34.mixture_hull_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.common_policy_iff_regret_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_common_policy_graph_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34PairGaugeAttainment.lean
+'O34.overlap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.finite_pair_gauge_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FirstOrderOverlap.lean
+'O34.overlap_quarter_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.balancing_anchor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ZeroMixture.lean
+'O34.zeroSupport_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.zeroMixture_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FirstOrderBounds.lean
+O34FirstOrderBounds.lean:35:114: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.exact_diag_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.diagonal_gauge_uniform_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FirstOrderLower.lean
+O34FirstOrderLower.lean:77:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.diagonal_gauge_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FirstOrderSequence.lean
+'O34.zeroSupport_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.firstOrder_joint_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ZeroSliceFinite.lean
+'O34.zeroSupport_le_iff_exact_tie_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SixLocalLP.lean
+'O34.six_lp_feasible_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.six_lp_common_upper_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ForwardTaylor.lean
+'O34.forward_taylor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34TangentRealization.lean
+O34TangentRealization.lean:99:5: warning: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'O34.forward_tangent_realized_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.tangent_of_local_feasible_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ChartFirstOrder.lean
+'O34.scaled_feasible_limit_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.forward_chart_normalized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RegularCoercivity.lean
+O34RegularCoercivity.lean:92:17: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+O34RegularCoercivity.lean:72:5: warning: unused variable `hbase`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+O34RegularCoercivity.lean:93:16: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲e̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34RegularCoercivity.lean:105:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵n̵g̵e̵n̵t̵B̵o̵x̵,̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲t̲a̲n̲g̲e̲n̲t̲B̲o̲x̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34RegularCoercivity.lean:106:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵n̵g̵e̵n̵t̵B̵o̵x̵,̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲t̲a̲n̲g̲e̲n̲t̲B̲o̲x̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34RegularCoercivity.lean:107:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34RegularCoercivity.lean:108:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O34.regular_forward_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.regular_forward_min_unit_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RadiusSlopeUsage.lean
+O34RadiusSlopeUsage.lean:48:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵s̵t̵e̵p̵G̵a̵u̵g̵e̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲s̲t̲e̲p̲G̲a̲u̲g̲e̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ (hd (φ n))]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O34.regular_local_coercivity_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.radius_lower_ray_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34GaugeContrast.lean
+O34GaugeContrast.lean:56:10: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34GaugeContrast.lean:56:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O34.exact_gauge_anchored_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_gauge_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RegularFiber.lean
+'O34.regular_forward_fiber_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.regular_forward_no_opposite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RegularLocalization.lean
+O34RegularLocalization.lean:19:14: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [thetaSet, ̲mem_setOf_eq, ̲mem_inter_iff, ̲mem_pi, ̲mem_univ, ̲true_implies, ̲child,
+        if_true,i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̲ForwardFeasible, ̲Box, ̲mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34RegularLocalization.lean:54:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34RegularLocalization.lean:54:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34RegularLocalization.lean:56:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+O34RegularLocalization.lean:56:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.regular_opposite_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.regular_same_outside_ball_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RegularRadiusLimit.lean
+O34RegularRadiusLimit.lean:140:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34RegularRadiusLimit.lean:155:74: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34RegularRadiusLimit.lean:140:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+O34RegularRadiusLimit.lean:155:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O34.regular_full_radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34BoundaryCompanion.lean
+'O34.companion_singleton_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_companion_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34BoundaryFiber.lean
+O34BoundaryFiber.lean:84:8: warning: 'change b true - b false = l' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34BoundaryFiber.lean:89:8: warning: 'change b false - b true = l' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34BoundaryFiber.lean:103:8: warning: 'change b false - b true = l' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34BoundaryFiber.lean:108:8: warning: 'change b true - b false = l' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'O34.boundary_forward_fiber_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_no_opposite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_tangent_flat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34BoundaryCoercivity.lean
+O34BoundaryCoercivity.lean:88:17: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+O34BoundaryCoercivity.lean:89:16: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲e̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34BoundaryCoercivity.lean:101:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵n̵g̵e̵n̵t̵B̵o̵x̵,̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲t̲a̲n̲g̲e̲n̲t̲B̲o̲x̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34BoundaryCoercivity.lean:102:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵n̵g̵e̵n̵t̵B̵o̵x̵,̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲t̲a̲n̲g̲e̲n̲t̲B̲o̲x̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34BoundaryCoercivity.lean:103:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34BoundaryCoercivity.lean:104:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O34.boundary_forward_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_forward_min_unit_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34BoundaryRadiusLimit.lean
+O34BoundaryRadiusLimit.lean:116:16: warning: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+O34BoundaryRadiusLimit.lean:221:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34BoundaryRadiusLimit.lean:236:74: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34BoundaryRadiusLimit.lean:221:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+O34BoundaryRadiusLimit.lean:236:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O34.boundary_full_radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ReverseMirror.lean
+O34ReverseMirror.lean:29:31: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O34.zeroSupport_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.reverseRadius_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.regular_reverse_full_radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_reverse_full_radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SingularAmbiguity.lean
+'O34.exact_opposite_witness_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.singular_ambiguity_radius_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SingularPositive.lean
+'O34.exact_same_zero_fiber_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.singular_positive_zero_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SingularPositiveLimit.lean
+'O34.singular_positive_radius_right_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RadiusTrichotomy.lean
+'O34.trichotomy_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_forward_radius_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_reverse_radius_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.trichotomy_no_fractional_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34PairSegmentActual.lean
+'MAIS_O34Segment.actual_segment_le_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.actual_two_profile_attains_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SegmentDegenerate.lean
+'MAIS_O34Segment.stationary_poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.stationary_poly_identically_zero_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.stationary_linear_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.stationary_constant_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34PairSegmentGeneral.lean
+O34PairSegmentGeneral.lean:16:13: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵,̵n̵o̵t̵_̵l̵e̵.̵m̵p̵r̵ ̵h̵n̵e̵g̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵a̵b̵s̵_̵o̵f̵_̵n̵e̵g̵ ̵h̵n̵e̵g̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵ ̵h̵x̵,̵a̵b̵s̵_̵o̵f̵_̵n̵e̵g̵[̲P̲r̲o̲d̲.̲s̲n̲d̲,̲ ̲n̲o̲t̲_̲l̲e̲.̲m̲p̲r̲ ̲h̲n̲e̲g̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲e̲g̲ ̲h̲n̲e̲g̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ ̲h̲x̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲e̲g̲ hy,
+      crossLinear_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34PairSegmentGeneral.lean:16:22: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵,̵n̵o̵t̵_̵l̵e̵.̵m̵p̵r̵ ̵h̵n̵e̵g̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵a̵b̵s̵_̵o̵f̵_̵n̵e̵g̵ ̵h̵n̵e̵g̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵ ̵h̵x̵,̵a̵b̵s̵_̵o̵f̵_̵n̵e̵g̵[̲P̲r̲o̲d̲.̲f̲s̲t̲,̲ ̲n̲o̲t̲_̲l̲e̲.̲m̲p̲r̲ ̲h̲n̲e̲g̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲e̲g̲ ̲h̲n̲e̲g̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ ̲h̲x̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲e̲g̲ hy,
+      crossLinear_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34PairSegmentGeneral.lean:74:46: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵v̵e̵r̵l̵a̵p̵,̵n̵o̵t̵_̵l̵e̵.̵m̵p̵r̵ ̵h̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲o̲v̲e̲r̲l̲a̲p̲,̲ ̲n̲o̲t̲_̲l̲e̲.̲m̲p̲r̲ ̲h̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲P̲r̲o̲d̲.̲s̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34PairSegmentGeneral.lean:74:55: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵v̵e̵r̵l̵a̵p̵,̵n̵o̵t̵_̵l̵e̵.̵m̵p̵r̵ ̵h̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲o̲v̲e̲r̲l̲a̲p̲,̲ ̲n̲o̲t̲_̲l̲e̲.̲m̲p̲r̲ ̲h̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲P̲r̲o̲d̲.̲f̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MAIS_O34Segment.general_two_profile_attains_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SegmentCandidates.lean
+'MAIS_O34Segment.exact_segment_candidate_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SegmentAlgebraic.lean
+'MAIS_O34Segment.proper_quadratic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.exact_finite_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.stationary_algebraic_over_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.ordered_profile_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34DegreeFour.lean
+'O34.exact_profile_polynomial_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34OrderedSegmentMaximum.lean
+'MAIS_O34Segment.exact_ordered_136_segment_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS_O34Segment.profile_residuals_linear_utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ThresholdQE.lean
+'O34.exact_threshold_finite_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.at_most_formula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.at_least_formula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.optimum_formula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.eliminated_optimum_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ThresholdAlgebraic.lean
+'O34.AlgebraicThreshold.name_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.AlgebraicThreshold.output_formula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.AlgebraicThreshold.singleton_tree_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ThresholdExactOutput.lean
+'O34.AlgebraicThreshold.check_name_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.AlgebraicThreshold.enumerate_names_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.AlgebraicThreshold.first_isolator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.AlgebraicThreshold.original_exact_graph_threshold_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== O34ThresholdAlgebraicInputs.lean
+'O34.AlgebraicThreshold.original_algebraic_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34GraphZeroLocus.lean
+'O34.flat_cross_iff_three_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_opposite_zero_iff_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.flat_cross_forces_corner_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_graph_zero_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.attained_graph_minimum_zero_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_uniform_zero_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34GraphBoundConstants.lean
+'O34.signedEdgeCost_zero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_profile_max_ge_edge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.edge_weighted_center_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34GraphTwoSided.lean
+'O34.exact_graph_upper_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_graph_lower_every_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_original_graph_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ZeroSliceVertices.lean
+O34ZeroSliceVertices.lean:101:8: warning: automatically included section variable(s) unused in theorem `_private.O34ZeroSliceVertices.0.O34.extreme_eq_supported_candidate`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+O34ZeroSliceVertices.lean:150:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O34.crossing_atom_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.zero_mixture_extreme_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.zeroSupport_max_at_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SixLPAttained.lean
+'O34.exact_vertex_lp_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_six_attained_lp_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34SixLPRadius.lean
+'O34.regular_radius_attained_six_lps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.boundary_radius_attained_six_lps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.attained_lps_reverse_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34CompanionEndpoints.lean
+'O34.companion_eq_interval_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.companion_empty_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.singular_B_exact_endpoint_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_truncated_endpoint_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34OriginalPropositions.lean
+'O34.original_admissible_margin_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_all_utilities_empty_above_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_supnorm_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34ProfilePushforward.lean
+O34ProfilePushforward.lean:20:78: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵u̵s̵h̵e̵d̵M̵a̵s̵s̵,̵p̵r̵o̵f̵i̵l̵e̵A̵c̵t̵i̵o̵n̵,̵b̵i̵t̵M̵a̵s̵s̵,̵r̵o̵o̵t̵W̵e̵i̵g̵h̵t̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵b̵o̵o̵l̵]̵[̲p̲u̲s̲h̲e̲d̲M̲a̲s̲s̲,̲ ̲p̲r̲o̲f̲i̲l̲e̲A̲c̲t̲i̲o̲n̲,̲ ̲b̲i̲t̲M̲a̲s̲s̲,̲ ̲r̲o̲o̲t̲W̲e̲i̲g̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+O34ProfilePushforward.lean:20:100: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+O34ProfilePushforward.lean:20:100: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+O34ProfilePushforward.lean:38:6: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  simp [forwardProfileExpectation, reverseProfileExpectation, ̲exact_profile_pushforward, ̲bitMass,
+        F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵b̵o̵o̵l̵,̵forward, ̲reverse, ̲rootWeight, ̲response]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O34.exact_profile_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_sixteen_pushforward_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_one_constant_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34LinearRadiusBounds.lean
+'O34.linear_radius_limit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.trichotomy_exact_rate_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34RelativeAlgebraicity.lean
+'O34.RelativeAlgebraicity.original_threshold_algebraic_over_input_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== O34RationalQueryWitness.lean
+'O34.strict_original_regret_violation_has_rational_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_common_policy_iff_all_rational_two_profile_queries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== O34FullClassPolicy.lean
+'O34.common_finite_policy_iff_pair_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.full_class_policy_errors_eq_radius_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_full_class_policy_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== O34FullClassPolicyDot.lean
+'O34.original_reverse_full_class_policy_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.exact_pair_mixture_dot_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O34.original_pair_gauge_equals_attained_mixture_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Complete source objects: 73
