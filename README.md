@@ -25,3 +25,5 @@ See each package for the exact scope and verification record. In particular, [MA
 - [MAIS-O82, issue #26](MAIS-O82/): independently replayed residual divergence, anchored-neuron argument, finite-width bound and Conjecture 5.2 in the prescribed order of limits.
 
 - [MAIS-O87, issue #35](MAIS-O87/): independently replayed eventual strict probe correction for each fixed positive diversity and the Gaussian misgeneralization probability limit zero.
+
+- [MAIS-O85, issue #13](MAIS-O85/): independently replayed convex-hull projection criterion for the leading max-margin direction, four feature families, and scope/invariance results.
