@@ -1,0 +1,33 @@
+Lean (version 4.37.1, commit 6be762c4573d467cf3159beda61a8e74cc269a36)
+Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Fresh replay.py output: --trust=0 -j1; no cached project modules
+PASS MAIS.A8.StandardFamily
+PASS MAIS.A8.GradBridge
+PASS MAIS.A8.Monotonicity
+PASS MAIS.O83.InitLaw
+PASS MAIS.O83.Main
+PASS MAIS
+PASS MAIS.O83.AxiomAudit
+'MAIS.A8.pStar_eq_natCeil_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.hasDerivAt_logisticLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.lambdaWeight_eq_neg_div_L_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.hasDerivAt_relu_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.hasDerivAt_cloningLoss_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.hasDerivAt_cloningLoss_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.gdStep_eq_exact_gd_on_diff_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.coin_policy_expressible_width_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.one_step_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.probe_logit_step_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.A8.probe_logit_traj_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.initMeasure_probe_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.initMeasure_probe_neg_toReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.initMeasure_probe_nonpos_toReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_step_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_prob_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_prob_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_theorem2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_no_coin_lover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_tie_credit_step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O83.o83_tie_credit_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All 7 modules and 21 axiom reports passed.

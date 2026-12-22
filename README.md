@@ -18,4 +18,6 @@ Mathematical credit belongs to the original contributors and cited prior work. E
 
 The formal statement must preserve the source definitions, assumptions, quantifiers, and conclusions. An independent scope check and a clean Lean 4 rebuild from source with pinned dependencies and `--trust=0` are required. No `sorry`, `admit`, or custom axioms are accepted. Completed entries report their actual axiom audit and reproducible commands. A material gap in a candidate is recorded separately rather than hidden by changing the theorem.
 
-No verification claims are published here yet.
+## Verified entries
+
+See each package for the exact scope and verification record. In particular, [MAIS-O83, issue #25](MAIS-O83/) contains the independently replayed candidate’s uniform finite-step bound, limit and tie-breaking results.
