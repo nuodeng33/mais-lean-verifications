@@ -1,0 +1,8 @@
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Flow.lean:700:54: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+exit=0 peak_KiB=2620292 elapsed_s=14.21

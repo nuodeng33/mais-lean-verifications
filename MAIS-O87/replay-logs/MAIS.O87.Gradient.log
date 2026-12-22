@@ -1,0 +1,34 @@
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Gradient.lean:205:68: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Gradient.lean:812:24: warning: This simp argument is unused:
+  i.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Gradient.lean:906:79: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Gradient.lean:1178:28: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hfail]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/e6bc56ff6470/O87-drive-review-20261223/MAIS/O87/Gradient.lean:1621:32: warning: This simp argument is unused:
+  LipschitzWith.const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+exit=0 peak_KiB=2417344 elapsed_s=16.37

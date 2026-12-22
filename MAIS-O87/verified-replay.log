@@ -1,0 +1,36 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+PASS MAIS.A8.StandardFamily
+PASS MAIS.O87.Model
+PASS MAIS.O87.Gradient
+PASS MAIS.O87.Flow
+PASS MAIS.O83.InitLaw
+PASS MAIS.O87.Main
+PASS MAIS
+PASS MAIS.O87.AxiomAudit
+'MAIS.O87.V_eq_sum_pathProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.one_sub_V_eq_sum_failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.one_sub_V_ge_pow_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.one_sub_V_ge_pow_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.hasDerivAt_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.kappa_left_adj_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.kappa_right_adj_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.Nc_ge_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.Pc_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.P1_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.exists_lipschitzWith_gradJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.exists_gradFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.gradFlow_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.gradFlow_continuous_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.A_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.kappa_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.left_adj_tendsto_atTop_or_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.right_adj_tendsto_atTop_or_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.not_all_adj_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.adj_logits_ge_of_probe_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.o87_eventual_neg_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.o87_prob_tendsto_zero_any_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.o87_prob_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MAIS.O87.o87_no_uniform_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 peak_KiB=2539136 elapsed_s=1.41
+
+All 8 modules and 24 axiom reports passed.

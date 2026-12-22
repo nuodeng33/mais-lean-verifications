@@ -23,3 +23,5 @@ The formal statement must preserve the source definitions, assumptions, quantifi
 See each package for the exact scope and verification record. In particular, [MAIS-O83, issue #25](MAIS-O83/) contains the independently replayed candidate’s uniform finite-step bound, limit and tie-breaking results.
 
 - [MAIS-O82, issue #26](MAIS-O82/): independently replayed residual divergence, anchored-neuron argument, finite-width bound and Conjecture 5.2 in the prescribed order of limits.
+
+- [MAIS-O87, issue #35](MAIS-O87/): independently replayed eventual strict probe correction for each fixed positive diversity and the Gaussian misgeneralization probability limit zero.
