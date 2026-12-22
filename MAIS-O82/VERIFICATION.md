@@ -1,0 +1,7 @@
+# Independent verification record
+
+The twelve source/configuration files were frozen and verified by SHA-256. The seven new source/configuration texts were retrieved from native Docs text runs, retaining every paragraph break; their document revisions were confirmed unchanged before publication. The five shared sources are byte-for-byte identical to the previously published O83 source revision. No mathematical statement or proof was changed.
+
+A separate AI-assisted non-author semantic review checked the original #26 candidate and pinned A8 problem: total residual divergence without conditioning or successful training assumptions; exact anchored-event probability; strict positivity of the event; positive learning rate without a small-step restriction; finite-width limit lower bound; and the prescribed order of limits. No additional assumptions or model changes were found. A positive probe, once reached, stays strictly positive; the sign statement is understood in this sense, not as a claim excluding intervening zero values.
+
+The included replay ran in an empty project-output directory against matching Lean/Mathlib. All ten project modules passed `--trust=0 -j1`, including the explicit O82 axiom audit. Its 26 reports contain only the three standard Lean axioms. Existing exact pinned Mathlib dependency objects from earlier source verification were reused; no cached project modules were accepted. No human peer-review or maintainer-acceptance claim is made.
