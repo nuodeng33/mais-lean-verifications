@@ -1,0 +1,7 @@
+MAIS/O69/OriginLaplace.lean:242:13: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WALL=18.88 sampled_RSS_KB=3302400 cumulative_child_peak_KB=3366228
